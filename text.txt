@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Church Youth Gathering Uganda | Arise, Shine! Isaiah 60:1</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;color:#111;line-height:1.6;background:#fff}
+header{background:#111;color:#fff;text-align:center;padding:50px 20px}
+header h1{font-size:36px;color:#FFD700;line-height:1.2}
+header p{max-width:700px;margin:15px auto;font-size:17px}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:14px 24px;margin:8px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:16px}
+.btn2{background:#FFD700;color:#111}
+section{padding:40px 20px;max-width:900px;margin:auto;text-align:center}
+h2{font-size:28px;margin-bottom:15px}
+h3{margin-bottom:8px}
+.box{background:#FFF8DC;padding:22px;margin:15px 0;border-radius:15px;text-align:left}
+.box2{background:#f2f2f2;padding:22px;margin:15px 0;border-radius:15px;text-align:left}
+footer{background:#111;color:#fff;text-align:center;padding:30px 20px}
+footer a{color:#FFD700}
+</style>
+</head>
+<body>
+
+<header>
+<p>CHURCH YOUTH GATHERING UGANDA</p>
+<h1>Arise, Shine!<br>For Your Light Has Come.</h1>
+<p><b>Isaiah 60:1</b> — "Arise, shine, for your light has come, and the glory of the LORD rises upon you."</p>
+<p>We gather youth from every church, school and street in Uganda to worship Jesus, grow in the Word, and show His love to disabled people on the streets.</p>
+<a class="btn" href="https://chat.whatsapp.com/BynMpHIFtsQFn7HMbw6fqR?s=cl&p=i&iam=2">Join WhatsApp Group</a>
+<a class="btn btn2" href="https://wa.me/256756801844">Join The Gathering</a>
+</header>
+
+<section>
+<h2>Who We Are</h2>
+<p>Church Youth Gathering Uganda brings together youth from all churches, schools and communities to worship, learn the Word of God, and serve our nation with love.</p>
+<br>
+<p>We believe the youth are not just the future — they are the NOW. When we rise, Uganda rises in faith, unity and love.</p>
+<br>
+<h2>Meet Our Founder</h2>
+<div class="box">
+<p><b>Bisoboka Samuel</b></p>
+<p>Founder — Church Youth Gathering Uganda</p>
+<p>Church: Hope of City Deliverance Church Mission</p>
+<p>Location: Kampala, Uganda</p>
+<p>WhatsApp: +256 756801844</p>
+<p><b>Arise, Shine! Isaiah 60:1</b></p>
+</div>
+</section>
+
+<section>
+<h2>What We Do</h2>
+<div class="box2"><h3>1. Worship & Fellowship</h3><p>Youth worship nights, praise, prayer and fellowship across Uganda.</p></div>
+<div class="box2"><h3>2. Bible Teaching</h3><p>We teach the Word of God to help youth grow strong in faith and character.</p></div>
+<div class="box2"><h3> 3. Service & Outreach</h3><p>We serve children, street youth and disabled people with food, love and hope.</p></div>
+<div class="box2"><h3>4. Youth Gospel Crusade</h3><p>Bibles, worship, preaching and youth gatherings in schools and communities.</p></div>
+</section>
+
+<section>
+<h2>Our Current Causes</h2>
+<div class="box"><h3>1. Youth Gospel Crusade</h3><p>Bibles, worship, preaching and youth gatherings across Uganda. Help us reach every youth with the Gospel.</p></div>
+<div class="box"><h3>2. Wheelchairs, Food & Medicine</h3><p>We support disabled people on the streets with wheelchairs, food, medicine and dignity. Your gift changes a life.</p></div>
+<div class="box"><h3>3. 1000 Bibles for Uganda</h3><p>We want to give 1000 Bibles to youth and children who have never owned one.</p></div>
+<a class="btn" href="https://wa.me/256756801844">Support on WhatsApp</a>
+</section>
+
+<section>
+<h2>Join Us • Give • Pray</h2>
+<p><b>WhatsApp:</b> +256 756801844</p>
+<p><b>Church:</b> Hope of City Deliverance Church Mission</p>
+<p><b>Location:</b> Kampala, Uganda</p>
+<p><b>Founder:</b> Bisoboka Samuel</p>
+<br>
+<a class="btn" href="https://chat.whatsapp.com/BynMpHIFtsQFn7HMbw6fqR?s=cl&p=i&iam=2">Join Our WhatsApp Group</a>
+<br>
+<a class="btn" href="https://wa.me/256756801844?text=Hello%20Samuel,%20I%20want%20to%20join%20Church%20Youth%20Gathering%20Uganda">Message Samuel on WhatsApp</a>
+</section>
+
+<footer>
+<p><b>Church Youth Gathering Uganda </b></p>
+<p>Arise, Shine! Isaiah 60:1</p>
+<p>Website: https://church-youth-gathering-uganda.tiiny.site</p>
+<p>© 2026 Church Youth Gathering Uganda. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
